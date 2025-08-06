@@ -1,0 +1,14 @@
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\bin\Debug\net9.0\InterfaceMovable.exe
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\bin\Debug\net9.0\InterfaceMovable.deps.json
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\bin\Debug\net9.0\InterfaceMovable.runtimeconfig.json
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\bin\Debug\net9.0\InterfaceMovable.dll
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\bin\Debug\net9.0\InterfaceMovable.pdb
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\obj\Debug\net9.0\InterfaceMovable.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\obj\Debug\net9.0\InterfaceMovable.AssemblyInfoInputs.cache
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\obj\Debug\net9.0\InterfaceMovable.AssemblyInfo.cs
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\obj\Debug\net9.0\InterfaceMovable.csproj.CoreCompileInputs.cache
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\obj\Debug\net9.0\InterfaceMovable.dll
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\obj\Debug\net9.0\refint\InterfaceMovable.dll
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\obj\Debug\net9.0\InterfaceMovable.pdb
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\obj\Debug\net9.0\InterfaceMovable.genruntimeconfig.cache
+C:\Users\Edem1\OneDrive\Desktop\dcit318-assignment2\InterfaceMovable\obj\Debug\net9.0\ref\InterfaceMovable.dll
